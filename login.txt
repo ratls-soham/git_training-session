@@ -1,1 +1,1 @@
-login page
+Login page for customers
